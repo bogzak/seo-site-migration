@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.0-rc.4
+
+- Verify the original query and target after a move, even when a lookup succeeds for a normalized URL.
+- Show the number of parameter filters, Page availability and response completeness in the shared OpenLinx queries.
+- Explain how to replace a manual installation without retaining files from older versions.
+
 ## 0.1.0-rc.3
 
 - Check product selection and permitted measurement separately when redirects or scripts change landing parameters.
