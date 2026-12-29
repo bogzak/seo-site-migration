@@ -2,7 +2,7 @@
 
 **A release can have more working redirects and a new outage.** Compare every phase against the same list of old addresses. Use this Agent Skill to plan a move, decide whether to accept a release or investigate losses in Google and Yandex. Work from a short list, a CMS export, a mapping proposal or saved responses.
 
-[Examples](examples/english.md) · [Review criteria](references/site-migration.md) · [Input format](references/move-checks.md)
+[Examples](examples/english.md) · [Review criteria](references/site-migration.md) · [Input format](references/move-checks.md) · [Browse all SEO skills for Google and Yandex](https://github.com/bogzak/seo-skills)
 
 ## Two fixes and a regression
 
