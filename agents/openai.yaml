@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO Site Migration"
+  short_description: "Review redirects and site moves for Google and Yandex"
+  default_prompt: "Use $seo-site-migration to check a site move against the old URLs, the redirect map and crawls from before and after the fixes."

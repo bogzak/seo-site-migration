@@ -1,0 +1,8 @@
+[
+  {"old_url":"https://old.example/catalog/a/#sizes","action":"move","expected_url":"https://new.example/store/a/#sizes"},
+  {"old_url":"https://old.example/guide/","action":"move","expected_url":"https://new.example/guide/"},
+  {"old_url":"https://old.example/card/","action":"move","expected_url":"https://new.example/card/"},
+  {"old_url":"https://old.example/end/","action":"remove"},
+  {"old_url":"https://old.example/rare/","action":"move","expected_url":"https://new.example/rare/"},
+  {"old_url":"https://old.example/help/","action":"move","expected_url":"https://new.example/help/"}
+]

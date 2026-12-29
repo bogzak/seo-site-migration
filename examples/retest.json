@@ -1,0 +1,13 @@
+[
+  {"url":"https://old.example/catalog/a/","status_code":301,"redirect_location":"https://new.example/catalog/a/","next_url":"https://new.example/catalog/a/"},
+  {"url":"https://new.example/catalog/a/","status_code":301,"redirect_location":"https://new.example/store/a/","next_url":"https://new.example/store/a/"},
+  {"url":"https://new.example/store/a/","status_code":200},
+  {"url":"https://old.example/guide/","status_code":301,"redirect_location":"https://new.example/guide/","next_url":"https://new.example/guide/"},
+  {"url":"https://new.example/guide/","status_code":200},
+  {"url":"https://old.example/card/","status_code":301,"redirect_location":"https://new.example/card/","next_url":"https://new.example/card/"},
+  {"url":"https://new.example/card/","status_code":200},
+  {"url":"https://old.example/end/","status_code":410},
+  {"url":"https://new.example/rare/","status_code":200},
+  {"url":"https://old.example/help/","status_code":301,"redirect_location":"https://new.example/help/","next_url":"https://new.example/help/"},
+  {"url":"https://new.example/help/","status_code":503}
+]
